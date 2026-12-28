@@ -1,6 +1,6 @@
-<svg viewBox="0 0 860 28" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Section 03: Method &amp; Research Map">
-  <rect width="860" height="28" fill="#FFFFFF"/>
-  <rect x="0" y="9" width="8" height="8" fill="#DC2626"/>
-  <text x="16" y="17.5" font-family="Cascadia Code, Consolas, Courier New, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#111111">03 // METHOD &amp; RESEARCH MAP</text>
-  <line x1="245" y1="13.5" x2="860" y2="13.5" stroke="#E4E4E7" stroke-width="1.2"/>
+<svg viewBox="0 0 920 26" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Section 03: Tools &amp; Experience">
+  <rect width="920" height="26" fill="#FFFFFF"/>
+  <circle cx="5" cy="13" r="4" fill="#059669"/>
+  <text x="17" y="17" font-family="Cascadia Code, Consolas, Courier New, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#0F172A">03 // TOOLS &amp; EXPERIENCE</text>
+  <line x1="232" y1="13" x2="920" y2="13" stroke="#CBD5E1" stroke-width="1.2"/>
 </svg>
