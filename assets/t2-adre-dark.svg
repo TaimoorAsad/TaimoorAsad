@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="ADRE-CXR Agent — Evidence-Grounded Radiology Explainer">
+  <title>ADRE-CXR Agent — Evidence-Grounded Radiology Explainer</title>
+  <desc>PA chest X-ray silhouette scan, ADRE LLM agent querying medical references, and grounded report drafting.</desc>
+  <style>
+    text { font-kerning: normal; }
+    
+  @keyframes p1Vis {
+    0%, 31.5% { opacity: 1; }
+    33.3%, 98.5% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  @keyframes p2Vis {
+    0%, 31.5% { opacity: 0; }
+    33.3%, 64.8% { opacity: 1; }
+    66.6%, 100% { opacity: 0; }
+  }
+  @keyframes p3Vis {
+    0%, 64.8% { opacity: 0; }
+    66.6%, 98.5% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  @keyframes p23Vis {
+    0%, 31.5% { opacity: 0; }
+    33.3%, 98.5% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  @keyframes blinkCur {
+    0%, 46% { opacity: 1; }
+    50%, 96% { opacity: 0.12; }
+    100% { opacity: 1; }
+  }
+  @keyframes pulseOp {
+    0%, 100% { opacity: 0.55; }
+    50% { opacity: 1; }
+  }
+  .p1  { animation: p1Vis 9s steps(1) infinite; }
+  .p2  { animation: p2Vis 9s steps(1) infinite; }
+  .p3  { animation: p3Vis 9s steps(1) infinite; }
+  .p23 { animation: p23Vis 9s steps(1) infinite; }
+  .cur { animation: blinkCur 1.1s steps(1) infinite; }
+
+    
+    @keyframes prog-ad-dark {
+      0% { width: 12px; fill: #FF5B3B; }
+      33% { width: 244px; fill: #FF5B3B; }
+      33.5% { fill: #60A5FA; }
+      66% { width: 488px; fill: #60A5FA; }
+      66.5% { fill: #34D399; }
+      99% { width: 740px; fill: #34D399; }
+      100% { width: 12px; fill: #FF5B3B; }
+    }
+    .prog-ad-dark { animation: prog-ad-dark 9s linear infinite; }
+    @keyframes scanY-ad-dark {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(156px); }
+    }
+    .scn-ad-dark { animation: scanY-ad-dark 3.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+  <defs><pattern id="dots-ad-dark" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="rgba(245,244,238,0.11)"/></pattern></defs>
+  <rect x="8.5" y="8.5" width="1189" height="429" fill="#FF4D2D"/>
+  <rect x="2.5" y="2.5" width="1189" height="429" fill="#18181D" stroke="#ECEBE4" stroke-width="3"/>
+  <rect x="34" y="34" width="233" height="26" fill="#FF5B3B" stroke="#ECEBE4" stroke-width="2"/><text x="150.5" y="51" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#111111">MEDICAL RAG · COLLABORATIVE</text><text x="34" y="104" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="31" font-weight="900" letter-spacing="-0.6" fill="#F5F4EE">ADRE-CXR</text><text x="34" y="142" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="31" font-weight="900" letter-spacing="-0.6" fill="#F5F4EE">AGENT</text><text x="34" y="184" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12.2" fill="#A9A8A0">Adapts ADRE document reasoning to</text><text x="34" y="205" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12.2" fill="#A9A8A0">chest X-ray reporting: checks missing</text><text x="34" y="226" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12.2" fill="#A9A8A0">evidence &amp; retrieves refs first.</text><line x1="34" y1="255" x2="394" y2="255" stroke="#ECEBE4" stroke-opacity="0.4" stroke-width="1.2"/><text x="34" y="275" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" font-weight="700" fill="#FF5B3B">→ EVIDENCE-SEEKING REPORT DRAFTING</text><rect x="34" y="293" width="89" height="24" fill="#222229" stroke="#ECEBE4" stroke-width="1.6"/><text x="78.5" y="309" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#F5F4EE">LLM Agent</text><rect x="131" y="293" width="105" height="24" fill="#222229" stroke="#ECEBE4" stroke-width="1.6"/><text x="183.5" y="309" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#F5F4EE">Medical RAG</text><rect x="244" y="293" width="105" height="24" fill="#222229" stroke="#ECEBE4" stroke-width="1.6"/><text x="296.5" y="309" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#F5F4EE">Chest X-Ray</text><rect x="34" y="324" width="51" height="24" fill="#222229" stroke="#ECEBE4" stroke-width="1.6"/><text x="59.5" y="340" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#F5F4EE">ADRE</text><rect x="93" y="324" width="66" height="24" fill="#222229" stroke="#ECEBE4" stroke-width="1.6"/><text x="126.0" y="340" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#F5F4EE">Python</text><rect x="424" y="22" width="746" height="392" fill="#121216" stroke="#ECEBE4" stroke-width="2.4"/><rect x="424" y="22" width="746" height="392" fill="url(#dots-ad-dark)"/>
+      <text x="448" y="45" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#A9A8A0">AGENTIC EVIDENCE-RETRIEVAL LOOP (DIAGRAM)</text>
+      <g class="p1"><rect x="951" y="34" width="205" height="25" fill="#FF5B3B" stroke="#ECEBE4" stroke-width="2"/><text x="1053.5" y="50.5" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#111111">01 / 03  SCAN CXR STUDY</text></g><g class="p2"><rect x="927" y="34" width="229" height="25" fill="#60A5FA" stroke="#ECEBE4" stroke-width="2"/><text x="1041.5" y="50.5" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#081526">02 / 03  RETRIEVE EVIDENCE</text></g><g class="p3"><rect x="951" y="34" width="205" height="25" fill="#34D399" stroke="#ECEBE4" stroke-width="2"/><text x="1053.5" y="50.5" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#081C14">03 / 03  GROUNDED DRAFT</text></g><rect x="427" y="406" width="740" height="5" fill="#222229"/><rect x="427" y="406" width="370" height="5" fill="#60A5FA" class="prog-ad-dark"/>
+
+      <!-- CXR Silhouette -->
+      <rect x="446" y="68" width="214" height="314" fill="#080C12" stroke="#ECEBE4" stroke-width="2"/>
+      <rect x="446" y="68" width="214" height="314" fill="none" stroke="#38BDF8" stroke-width="3" class="p1"/>
+      <text x="553" y="92" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#38BDF8">CXR INPUT · PA VIEW</text>
+      <line x1="496" y1="126" x2="610" y2="126" stroke="#8FA1B4" stroke-width="4" stroke-linecap="round"/>
+      <rect x="548" y="122" width="10" height="178" rx="4" fill="#64748B" opacity="0.75"/>
+      <ellipse cx="516" cy="212" rx="34" ry="74" fill="#2A3646" stroke="#536578" stroke-width="2"/>
+      <ellipse cx="590" cy="212" rx="34" ry="74" fill="#2A3646" stroke="#536578" stroke-width="2"/>
+      <line x1="460" y1="128" x2="646" y2="128" stroke="#38BDF8" stroke-width="2.5" opacity="0.88" class="scn-ad-dark"/>
+      <rect x="568" y="182" width="44" height="44" fill="#F43F5E" fill-opacity="0.18" stroke="#FB7185" stroke-width="2.2"/>
+      <text x="553" y="346" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FB7185">FLAG: VERIFY CUE</text>
+      <text x="553" y="366" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="8.5" fill="#7D90A4">illustrative silhouette</text>
+
+      <!-- Agent Box -->
+      <line x1="660" y1="150" x2="692" y2="150" stroke="#FF5B3B" stroke-width="2.4"/><polygon points="688,144 698,150 688,156" fill="#FF5B3B"/>
+      <rect x="700" y="90" width="186" height="122" fill="#18181D" stroke="#FF5B3B" stroke-width="2.2"/>
+      <rect x="700" y="90" width="186" height="122" fill="none" stroke="#60A5FA" stroke-width="2.6" class="p2"/>
+      <text x="793" y="116" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="800" fill="#FF5B3B">ADRE LLM AGENT</text>
+      <text x="793" y="142" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#F5F4EE">1. Check missing</text>
+      <text x="793" y="160" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#A9A8A0">clinical evidence</text>
+      <text x="793" y="186" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="9.8" font-weight="700" fill="#60A5FA">→ 2. Issue RAG query</text>
+
+      <!-- Bidirectional RAG Packets -->
+      <path id="ragD-dark" d="M772 212 L772 262" fill="none" stroke="#60A5FA" stroke-width="2" stroke-dasharray="4 3"/>
+      <path id="ragU-dark" d="M814 262 L814 212" fill="none" stroke="#34D399" stroke-width="2.2"/>
+      <circle r="4.6" fill="#60A5FA"><animateMotion dur="1.5s" repeatCount="indefinite"><mpath href="#ragD-dark"/></animateMotion></circle>
+      <circle r="4.6" fill="#34D399"><animateMotion dur="1.5s" begin="-0.75s" repeatCount="indefinite"><mpath href="#ragU-dark"/></animateMotion></circle>
+
+      <!-- Medical References DB -->
+      <path d="M718 282 v70 a75 18 0 0 0 150 0 v-70" fill="#3A1812" stroke="#FF5B3B" stroke-width="2"/>
+      <ellipse cx="793" cy="282" rx="75" ry="18" fill="#222229" stroke="#FF5B3B" stroke-width="2"/>
+      <text x="793" y="324" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="800" fill="#F5F4EE">MEDICAL</text>
+      <text x="793" y="340" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#FF5B3B">REFERENCES</text>
+
+      <!-- Grounded Report Output -->
+      <line x1="886" y1="150" x2="918" y2="150" stroke="#34D399" stroke-width="2.4"/><polygon points="914,144 924,150 914,156" fill="#34D399"/>
+      <rect x="926" y="76" width="224" height="296" fill="#18181D" stroke="#ECEBE4" stroke-width="2"/>
+      <rect x="926" y="76" width="224" height="296" fill="none" stroke="#34D399" stroke-width="2.8" class="p3"/>
+      <rect x="926" y="76" width="224" height="34" fill="#34D399"/>
+      <text x="1038" y="98" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10.8" font-weight="800" fill="#081C14">GROUNDED REPORT</text>
+      <text x="944" y="138" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#A9A8A0">FINDINGS</text>
+      <rect x="944" y="148" width="144" height="9" fill="#F5F4EE" opacity="0.72" class="p23"/>
+      <g class="p3">
+        <rect x="1096" y="145" width="38" height="15" fill="#0F2E24" stroke="#34D399"/>
+        <text x="1115" y="156" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="8.2" font-weight="700" fill="#34D399">[R1]</text>
+      </g>
+      <rect x="944" y="176" width="128" height="9" fill="#A9A8A0" opacity="0.65" class="p23"/>
+      <rect x="944" y="196" width="154" height="9" fill="#F5F4EE" opacity="0.72" class="p3"/>
+      <g class="p3">
+        <rect x="1096" y="193" width="38" height="15" fill="#3A1812" stroke="#FF5B3B"/>
+        <text x="1115" y="204" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="8.2" font-weight="700" fill="#FF5B3B">[R2]</text>
+      </g>
+      <line x1="944" y1="226" x2="1132" y2="226" stroke="#ECEBE4"/>
+      <text x="944" y="250" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#A9A8A0">IMPRESSION</text>
+      <rect x="944" y="262" width="176" height="9" fill="#F5F4EE" opacity="0.7" class="p3"/>
+      <rect x="944" y="282" width="120" height="9" fill="#A9A8A0" opacity="0.55" class="p3"/>
+      <rect x="944" y="316" width="188" height="36" fill="#222229" stroke="#ECEBE4"/>
+      <text x="1038" y="338" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#77766E" class="p1">… DRAFTING</text>
+      <text x="1038" y="338" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#60A5FA" class="p2">… RETRIEVING</text>
+      <g class="p3">
+        <rect x="944" y="316" width="188" height="36" fill="#0F2E24" stroke="#34D399" stroke-width="1.8"/>
+        <text x="1038" y="338" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#34D399">✓ EVIDENCE LINKED</text>
+      </g>
+</svg>

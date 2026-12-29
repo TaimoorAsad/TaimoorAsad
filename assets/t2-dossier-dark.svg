@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="304" viewBox="0 0 1200 304" role="img" aria-label="Researcher Dossier and Constellation">
+  <title>Researcher Dossier and Constellation</title>
+  <desc>Researcher overview, Q1–Q3 questions, and animated research constellation linking 5 projects.</desc>
+  <style>
+    text { font-kerning: normal; }
+    
+  @keyframes p1Vis {
+    0%, 31.5% { opacity: 1; }
+    33.3%, 98.5% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  @keyframes p2Vis {
+    0%, 31.5% { opacity: 0; }
+    33.3%, 64.8% { opacity: 1; }
+    66.6%, 100% { opacity: 0; }
+  }
+  @keyframes p3Vis {
+    0%, 64.8% { opacity: 0; }
+    66.6%, 98.5% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  @keyframes p23Vis {
+    0%, 31.5% { opacity: 0; }
+    33.3%, 98.5% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  @keyframes blinkCur {
+    0%, 46% { opacity: 1; }
+    50%, 96% { opacity: 0.12; }
+    100% { opacity: 1; }
+  }
+  @keyframes pulseOp {
+    0%, 100% { opacity: 0.55; }
+    50% { opacity: 1; }
+  }
+  .p1  { animation: p1Vis 9s steps(1) infinite; }
+  .p2  { animation: p2Vis 9s steps(1) infinite; }
+  .p3  { animation: p3Vis 9s steps(1) infinite; }
+  .p23 { animation: p23Vis 9s steps(1) infinite; }
+  .cur { animation: blinkCur 1.1s steps(1) infinite; }
+
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+  <defs><pattern id="dots-dos-dark" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="rgba(245,244,238,0.11)"/></pattern></defs>
+  <rect x="8.5" y="8.5" width="1189" height="293" fill="#FF4D2D"/>
+  <rect x="2.5" y="2.5" width="1189" height="293" fill="#18181D" stroke="#ECEBE4" stroke-width="3"/>
+  
+      <text x="36" y="46" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#FF5B3B">WHOAMI // RESEARCHER DOSSIER <tspan class="cur">█</tspan></text>
+      <line x1="36" y1="58" x2="528" y2="58" stroke="#ECEBE4" stroke-width="1.5"/>
+      <g font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12.5">
+        <text x="36" y="90" fill="#FF5B3B" font-weight="700">degree</text><text x="144" y="90" fill="#F5F4EE">B.S. Software Eng., SEECS, NUST (’27)</text>
+        <text x="36" y="118" fill="#34D399" font-weight="700">lab</text><text x="144" y="118" fill="#F5F4EE">AI/ML Research Intern, TUKL R&amp;D Lab</text>
+        <text x="36" y="146" fill="#60A5FA" font-weight="700">focus</text><text x="144" y="146" fill="#F5F4EE">Provenance-aware medical &amp; edge AI</text>
+        <text x="36" y="174" fill="#FF5B3B" font-weight="700">goal</text><text x="144" y="174" fill="#F5F4EE">M.Sc. in Data Engineering &amp; AI</text>
+      </g>
+
+      <rect x="36" y="198" width="156" height="76" fill="#222229" stroke="#ECEBE4" stroke-width="2"/>
+      <rect x="36" y="198" width="156" height="6" fill="#FF5B3B"/>
+      <text x="48" y="220" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FF5B3B">Q1 · MRI</text>
+      <text x="48" y="240" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F5F4EE">Auditable local</text>
+      <text x="48" y="257" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" fill="#A9A8A0">RF offset choice</text>
+
+      <rect x="204" y="198" width="156" height="76" fill="#222229" stroke="#ECEBE4" stroke-width="2"/>
+      <rect x="204" y="198" width="156" height="6" fill="#60A5FA"/>
+      <text x="216" y="220" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#60A5FA">Q2 · KG SAFETY</text>
+      <text x="216" y="240" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F5F4EE">Mitigating polarity</text>
+      <text x="216" y="257" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" fill="#A9A8A0">blindness in drugs</text>
+
+      <rect x="372" y="198" width="156" height="76" fill="#222229" stroke="#ECEBE4" stroke-width="2"/>
+      <rect x="372" y="198" width="156" height="6" fill="#34D399"/>
+      <text x="384" y="220" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#34D399">Q3 · EDGE AI</text>
+      <text x="384" y="240" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F5F4EE">Graceful fallback</text>
+      <text x="384" y="257" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" fill="#A9A8A0">under fault/offline</text>
+
+      <rect x="560" y="24" width="610" height="252" fill="#121216" stroke="#ECEBE4" stroke-width="2.4"/><rect x="560" y="24" width="610" height="252" fill="url(#dots-dos-dark)"/>
+      <text x="580" y="50" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#FF5B3B">RESEARCH CONSTELLATION</text>
+      <path id="sp1-dark" d="M684 152 L774 100" fill="none" stroke="#ECEBE4" stroke-opacity="0.45" stroke-width="2"/>
+      <path id="sp2-dark" d="M684 152 L774 152" fill="none" stroke="#ECEBE4" stroke-opacity="0.45" stroke-width="2"/>
+      <path id="sp3-dark" d="M684 152 L774 204" fill="none" stroke="#ECEBE4" stroke-opacity="0.45" stroke-width="2"/>
+      <path d="M926 100 L976 80 M926 100 L976 116 M926 152 L976 152 M926 204 L976 188 M926 204 L976 224" fill="none" stroke="#ECEBE4" stroke-opacity="0.38" stroke-width="1.6"/>
+      <circle r="4.6" fill="#FF5B3B"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#sp1-dark"/></animateMotion></circle>
+      <circle r="4.6" fill="#60A5FA"><animateMotion dur="3s" begin="-1s" repeatCount="indefinite"><mpath href="#sp2-dark"/></animateMotion></circle>
+      <circle r="4.6" fill="#34D399"><animateMotion dur="3s" begin="-2s" repeatCount="indefinite"><mpath href="#sp3-dark"/></animateMotion></circle>
+
+      <g transform="translate(634, 152)">
+        <circle cx="0" cy="0" r="50" fill="none" stroke="#FF5B3B" stroke-dasharray="4 4" stroke-width="1.6">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <circle cx="634" cy="152" r="42" fill="#3A1812" stroke="#ECEBE4" stroke-width="2.4"/>
+      <text x="634" y="149" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#F5F4EE">Checkable</text>
+      <text x="634" y="164" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#FF5B3B">AI Systems</text>
+
+      <rect x="774" y="85" width="152" height="30" fill="#18181D" stroke="#FF5B3B" stroke-width="2"/>
+      <circle cx="790" cy="100" r="5" fill="#FF5B3B"/><text x="802" y="104" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F5F4EE">Medical Imaging</text>
+      <rect x="774" y="137" width="152" height="30" fill="#18181D" stroke="#60A5FA" stroke-width="2"/>
+      <circle cx="790" cy="152" r="5" fill="#60A5FA"/><text x="802" y="156" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F5F4EE">KG Drug Safety</text>
+      <rect x="774" y="189" width="152" height="30" fill="#18181D" stroke="#34D399" stroke-width="2"/>
+      <circle cx="790" cy="204" r="5" fill="#34D399"/><text x="802" y="208" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F5F4EE">Edge &amp; Fallback</text>
+
+      <g font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700">
+        <rect x="976" y="67" width="178" height="25" fill="#3A1812" stroke="#ECEBE4" stroke-width="1.6"/>
+        <text x="988" y="83.5" fill="#F5F4EE">FreqScout</text><text x="1144" y="83" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="8.5" fill="#FF5B3B">dev</text>
+        <rect x="976" y="103" width="178" height="25" fill="#3A1812" stroke="#ECEBE4" stroke-width="1.6"/>
+        <text x="988" y="119.5" fill="#F5F4EE">ADRE-CXR</text><text x="1144" y="119" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="8.5" fill="#FF5B3B">collab</text>
+        <rect x="976" y="139" width="178" height="25" fill="#162742" stroke="#ECEBE4" stroke-width="1.6"/>
+        <text x="988" y="155.5" fill="#F5F4EE">Cure or Cause?</text><text x="1144" y="155" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="8.5" fill="#60A5FA">ms.</text>
+        <rect x="976" y="175" width="178" height="25" fill="#0F2E24" stroke="#ECEBE4" stroke-width="1.6"/>
+        <text x="988" y="191.5" fill="#F5F4EE">Smart Irrigation</text><text x="1144" y="191" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="8.5" fill="#34D399">done</text>
+        <rect x="976" y="211" width="178" height="25" fill="#0F2E24" stroke="#ECEBE4" stroke-width="1.6"/>
+        <text x="988" y="227.5" fill="#F5F4EE">Solar PV INT8</text><text x="1144" y="227" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="8.5" fill="#34D399">done</text>
+      </g>
+</svg>

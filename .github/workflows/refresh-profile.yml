@@ -1,4 +1,4 @@
-name: Refresh Illuminated Scientific Codex
+name: Refresh Theme 2 Profile
 
 on:
   schedule:
@@ -26,8 +26,8 @@ jobs:
           GH_USERNAME: TaimoorAsad
         run: python scripts/fetch_stats.py
 
-      - name: Rebuild animated Codex SVGs and README recent section
-        run: python scripts/build_codex.py
+      - name: Rebuild Theme 2 Neo-Architectural SVGs and README recent section
+        run: python scripts/build_theme2.py
 
       - name: Commit updated assets if changed
         run: |
@@ -35,7 +35,7 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/stats.json assets README.md
-            git commit -m "chore: refresh Illuminated Scientific Codex stats and SVGs"
+            git commit -m "chore: refresh Theme 2 profile stats and SVGs"
             git push
           else
             echo "No changes to commit."
