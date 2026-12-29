@@ -1,0 +1,295 @@
+{
+  "username": "TaimoorAsad",
+  "updated_at": "2026-12-29",
+  "joined": "Jun '23",
+  "public_repos": 20,
+  "collab_repos": 6,
+  "collab_public": 4,
+  "contributions_total": 200,
+  "public_commits": 88,
+  "restricted_contributions": 105,
+  "weekly_is_illustrative": false,
+  "weekly": [
+    {
+      "first_day": "2025-12-28",
+      "count": 0
+    },
+    {
+      "first_day": "2026-01-04",
+      "count": 0
+    },
+    {
+      "first_day": "2026-01-11",
+      "count": 0
+    },
+    {
+      "first_day": "2026-01-18",
+      "count": 2
+    },
+    {
+      "first_day": "2026-01-25",
+      "count": 12
+    },
+    {
+      "first_day": "2026-02-01",
+      "count": 5
+    },
+    {
+      "first_day": "2026-02-08",
+      "count": 0
+    },
+    {
+      "first_day": "2026-02-15",
+      "count": 0
+    },
+    {
+      "first_day": "2026-02-22",
+      "count": 12
+    },
+    {
+      "first_day": "2026-03-01",
+      "count": 16
+    },
+    {
+      "first_day": "2026-03-08",
+      "count": 10
+    },
+    {
+      "first_day": "2026-03-15",
+      "count": 14
+    },
+    {
+      "first_day": "2026-03-22",
+      "count": 2
+    },
+    {
+      "first_day": "2026-03-29",
+      "count": 9
+    },
+    {
+      "first_day": "2026-04-05",
+      "count": 1
+    },
+    {
+      "first_day": "2026-04-12",
+      "count": 14
+    },
+    {
+      "first_day": "2026-04-19",
+      "count": 14
+    },
+    {
+      "first_day": "2026-04-26",
+      "count": 7
+    },
+    {
+      "first_day": "2026-05-03",
+      "count": 3
+    },
+    {
+      "first_day": "2026-05-10",
+      "count": 0
+    },
+    {
+      "first_day": "2026-05-17",
+      "count": 0
+    },
+    {
+      "first_day": "2026-05-24",
+      "count": 2
+    },
+    {
+      "first_day": "2026-05-31",
+      "count": 6
+    },
+    {
+      "first_day": "2026-06-07",
+      "count": 3
+    },
+    {
+      "first_day": "2026-06-14",
+      "count": 0
+    },
+    {
+      "first_day": "2026-06-21",
+      "count": 0
+    },
+    {
+      "first_day": "2026-06-28",
+      "count": 0
+    },
+    {
+      "first_day": "2026-07-05",
+      "count": 15
+    },
+    {
+      "first_day": "2026-07-12",
+      "count": 0
+    },
+    {
+      "first_day": "2026-07-19",
+      "count": 0
+    },
+    {
+      "first_day": "2026-07-26",
+      "count": 0
+    },
+    {
+      "first_day": "2026-08-02",
+      "count": 6
+    },
+    {
+      "first_day": "2026-08-09",
+      "count": 0
+    },
+    {
+      "first_day": "2026-08-16",
+      "count": 2
+    },
+    {
+      "first_day": "2026-08-23",
+      "count": 3
+    },
+    {
+      "first_day": "2026-08-30",
+      "count": 6
+    },
+    {
+      "first_day": "2026-09-06",
+      "count": 5
+    },
+    {
+      "first_day": "2026-09-13",
+      "count": 6
+    },
+    {
+      "first_day": "2026-09-20",
+      "count": 3
+    },
+    {
+      "first_day": "2026-09-27",
+      "count": 0
+    },
+    {
+      "first_day": "2026-10-04",
+      "count": 0
+    },
+    {
+      "first_day": "2026-10-11",
+      "count": 0
+    },
+    {
+      "first_day": "2026-10-18",
+      "count": 0
+    },
+    {
+      "first_day": "2026-10-25",
+      "count": 3
+    },
+    {
+      "first_day": "2026-11-01",
+      "count": 0
+    },
+    {
+      "first_day": "2026-11-08",
+      "count": 2
+    },
+    {
+      "first_day": "2026-11-15",
+      "count": 0
+    },
+    {
+      "first_day": "2026-11-22",
+      "count": 1
+    },
+    {
+      "first_day": "2026-11-29",
+      "count": 0
+    },
+    {
+      "first_day": "2026-12-06",
+      "count": 5
+    },
+    {
+      "first_day": "2026-12-13",
+      "count": 2
+    },
+    {
+      "first_day": "2026-12-20",
+      "count": 4
+    },
+    {
+      "first_day": "2026-12-27",
+      "count": 5
+    }
+  ],
+  "languages": [
+    {
+      "name": "TypeScript",
+      "bytes": 1080235,
+      "pct": 57.2
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 395702,
+      "pct": 21.0
+    },
+    {
+      "name": "Python",
+      "bytes": 205700,
+      "pct": 10.9
+    },
+    {
+      "name": "Java",
+      "bytes": 183427,
+      "pct": 9.7
+    },
+    {
+      "name": "C/C++",
+      "bytes": 22405,
+      "pct": 1.2
+    }
+  ],
+  "recent": [
+    {
+      "repo": "dmunish/deep-learning",
+      "label": "dmunish/deep-learning",
+      "url": "https://github.com/dmunish/deep-learning",
+      "pushed_at": "2026-12-28T04:58:30Z",
+      "date_short": "Dec 28",
+      "note": "OptimusKG polarity audit \u00b7 collab"
+    },
+    {
+      "repo": "TaimoorAsad/Smart-Irrigation-IOT",
+      "label": "Smart-Irrigation-IOT",
+      "url": "https://github.com/TaimoorAsad/Smart-Irrigation-IOT",
+      "pushed_at": "2026-12-22T00:57:06Z",
+      "date_short": "Dec 22",
+      "note": "ESP32 \u00b7 LoRa \u00b7 INT8 MLP"
+    },
+    {
+      "repo": "TaimoorAsad/FreqScout",
+      "label": "FreqScout",
+      "url": "https://github.com/TaimoorAsad/FreqScout",
+      "pushed_at": "2026-12-12T11:56:20Z",
+      "date_short": "Dec 12",
+      "note": "3.0T bSSFP SSE studio"
+    },
+    {
+      "repo": "moazzam71005/Agentic_Document_Reasoning_for_evidence-grounded_chest_X-ray_report_generation",
+      "label": "ADRE-CXR",
+      "url": "https://github.com/moazzam71005/Agentic_Document_Reasoning_for_evidence-grounded_chest_X-ray_report_generation",
+      "pushed_at": "2026-09-10T07:51:55Z",
+      "date_short": "Sep 10",
+      "note": "Evidence-grounded CXR agent"
+    },
+    {
+      "repo": "TaimoorAsad/Solar-PV-Panel-Fault-Classification-Using-Panel-Focused-Preprocessing-and-EfficientNetV2",
+      "label": "Solar-PV-Fault-Class.",
+      "url": "https://github.com/TaimoorAsad/Solar-PV-Panel-Fault-Classification-Using-Panel-Focused-Preprocessing-and-EfficientNetV2",
+      "pushed_at": "2026-04-26T18:53:26Z",
+      "date_short": "Apr 26",
+      "note": "EfficientNetV2B0 \u00b7 TFLite"
+    }
+  ]
+}
