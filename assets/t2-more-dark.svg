@@ -63,7 +63,7 @@
         <rect x="28" y="28" width="24" height="24" fill="#FF5B3B" fill-opacity="0.35" stroke="#FF5B3B"/>
       </g>
       <rect x="704" y="148" width="466" height="74" fill="#222229" stroke="#ECEBE4" stroke-width="1.6"/>
-      <text x="724" y="172" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#60A5FA">CURRENTLY · COLLABORATION</text>
-      <text x="724" y="195" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#F5F4EE">Preparing for M.Sc. in Data Engineering &amp; AI. Open to research</text>
-      <text x="724" y="212" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#A9A8A0">collaborations in checkable medical-imaging &amp; agentic AI.</text>
+      <text x="724" y="172" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#60A5FA">COLLABORATION</text>
+      <text x="724" y="195" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#F5F4EE">Open to research &amp; engineering collaborations in checkable</text>
+      <text x="724" y="212" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#A9A8A0">medical imaging, biomedical KG safety, and edge AI.</text>
 </svg>

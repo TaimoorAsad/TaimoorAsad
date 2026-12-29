@@ -72,7 +72,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/t2-more-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/t2-more-light.svg" />
-  <img alt="Experience timeline (TUKL R&D Lab, NSTP/AgIStreams, Murabbi Pvt Ltd, Freelance AI on Fiverr), Solar PV Panel Fault Classification card, and M.Sc. collaboration interests" src="./assets/t2-more-light.svg" width="100%" />
+  <img alt="Experience timeline (TUKL R&D Lab, NSTP/AgIStreams, Murabbi Pvt Ltd, Freelance AI on Fiverr), Solar PV Panel Fault Classification card, and collaboration interests" src="./assets/t2-more-light.svg" width="100%" />
 </picture>
 
 <p align="center">

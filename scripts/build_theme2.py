@@ -266,7 +266,7 @@ def build_hero(mode: str, stats: dict) -> str:
       <text x="44" y="216" font-family="{MONO}" font-size="12.6" fill="{p['muted']}">I build AI prototypes where evidence, uncertainty &amp; safe fallbacks stay visible.</text>
       <rect x="44" y="238" width="760" height="5" fill="{p['panel2']}"/>
       <rect x="44" y="238" width="180" height="5" fill="{p['a1']}" class="slide-{uid}"/>
-      <text x="44" y="264" font-family="{MONO}" font-size="11" fill="{p['subtle']}">github.com/TaimoorAsad   ·   B.S. Software Engineering (June 2027)   ·   M.Sc. Data Eng. &amp; AI</text>
+      <text x="44" y="264" font-family="{MONO}" font-size="11" fill="{p['subtle']}">github.com/TaimoorAsad   ·   B.S. Software Engineering, SEECS, NUST (June 2027)</text>
 
       <!-- Animated Bauhaus Geometric Emblem (FIG · 00) -->
       <g transform="translate(886, 22)">
@@ -307,10 +307,9 @@ def build_dossier(mode: str, stats: dict) -> str:
       <text x="36" y="46" font-family="{MONO}" font-size="11.5" font-weight="700" letter-spacing="1" fill="{p['a1']}">WHOAMI // RESEARCHER DOSSIER <tspan class="cur">█</tspan></text>
       <line x1="36" y1="58" x2="528" y2="58" stroke="{p['line']}" stroke-width="1.5"/>
       <g font-family="{MONO}" font-size="12.5">
-        <text x="36" y="90" fill="{p['a1']}" font-weight="700">degree</text><text x="144" y="90" fill="{p['text']}">B.S. Software Eng., SEECS, NUST (’27)</text>
-        <text x="36" y="118" fill="{p['a2']}" font-weight="700">lab</text><text x="144" y="118" fill="{p['text']}">AI/ML Research Intern, TUKL R&amp;D Lab</text>
-        <text x="36" y="146" fill="{p['a3']}" font-weight="700">focus</text><text x="144" y="146" fill="{p['text']}">Provenance-aware medical &amp; edge AI</text>
-        <text x="36" y="174" fill="{p['a1']}" font-weight="700">goal</text><text x="144" y="174" fill="{p['text']}">M.Sc. in Data Engineering &amp; AI</text>
+        <text x="36" y="96" fill="{p['a1']}" font-weight="700">degree</text><text x="144" y="96" fill="{p['text']}">B.S. Software Eng., SEECS, NUST (’27)</text>
+        <text x="36" y="130" fill="{p['a2']}" font-weight="700">lab</text><text x="144" y="130" fill="{p['text']}">AI/ML Research Intern, TUKL R&amp;D Lab</text>
+        <text x="36" y="164" fill="{p['a3']}" font-weight="700">focus</text><text x="144" y="164" fill="{p['text']}">Provenance-aware medical &amp; edge AI</text>
       </g>
 
       <rect x="36" y="198" width="156" height="76" fill="{p['panel2']}" stroke="{p['line']}" stroke-width="2"/>
@@ -853,9 +852,9 @@ def build_more(mode: str) -> str:
         <rect x="28" y="28" width="24" height="24" fill="{p['a1']}" fill-opacity="0.35" stroke="{p['a1']}"/>
       </g>
       <rect x="704" y="148" width="466" height="74" fill="{p['panel2']}" stroke="{p['line']}" stroke-width="1.6"/>
-      <text x="724" y="172" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{p['a3']}">CURRENTLY · COLLABORATION</text>
-      <text x="724" y="195" font-family="{SANS}" font-size="12" fill="{p['text']}">Preparing for M.Sc. in Data Engineering &amp; AI. Open to research</text>
-      <text x="724" y="212" font-family="{SANS}" font-size="12" fill="{p['muted']}">collaborations in checkable medical-imaging &amp; agentic AI.</text>"""
+      <text x="724" y="172" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{p['a3']}">COLLABORATION</text>
+      <text x="724" y="195" font-family="{SANS}" font-size="12" fill="{p['text']}">Open to research &amp; engineering collaborations in checkable</text>
+      <text x="724" y="212" font-family="{SANS}" font-size="12" fill="{p['muted']}">medical imaging, biomedical KG safety, and edge AI.</text>"""
     return card_shell(
         1200, 248, p,
         "Experience, Solar PV Fault Classification & Collaboration",

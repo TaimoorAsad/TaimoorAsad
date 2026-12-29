@@ -51,10 +51,9 @@
       <text x="36" y="46" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#FF5B3B">WHOAMI // RESEARCHER DOSSIER <tspan class="cur">█</tspan></text>
       <line x1="36" y1="58" x2="528" y2="58" stroke="#ECEBE4" stroke-width="1.5"/>
       <g font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12.5">
-        <text x="36" y="90" fill="#FF5B3B" font-weight="700">degree</text><text x="144" y="90" fill="#F5F4EE">B.S. Software Eng., SEECS, NUST (’27)</text>
-        <text x="36" y="118" fill="#34D399" font-weight="700">lab</text><text x="144" y="118" fill="#F5F4EE">AI/ML Research Intern, TUKL R&amp;D Lab</text>
-        <text x="36" y="146" fill="#60A5FA" font-weight="700">focus</text><text x="144" y="146" fill="#F5F4EE">Provenance-aware medical &amp; edge AI</text>
-        <text x="36" y="174" fill="#FF5B3B" font-weight="700">goal</text><text x="144" y="174" fill="#F5F4EE">M.Sc. in Data Engineering &amp; AI</text>
+        <text x="36" y="96" fill="#FF5B3B" font-weight="700">degree</text><text x="144" y="96" fill="#F5F4EE">B.S. Software Eng., SEECS, NUST (’27)</text>
+        <text x="36" y="130" fill="#34D399" font-weight="700">lab</text><text x="144" y="130" fill="#F5F4EE">AI/ML Research Intern, TUKL R&amp;D Lab</text>
+        <text x="36" y="164" fill="#60A5FA" font-weight="700">focus</text><text x="144" y="164" fill="#F5F4EE">Provenance-aware medical &amp; edge AI</text>
       </g>
 
       <rect x="36" y="198" width="156" height="76" fill="#222229" stroke="#ECEBE4" stroke-width="2"/>
