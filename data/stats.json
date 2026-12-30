@@ -1,12 +1,12 @@
 {
   "username": "TaimoorAsad",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "joined": "Jun '23",
   "public_repos": 20,
-  "collab_repos": 6,
+  "collab_repos": 4,
   "collab_public": 4,
-  "contributions_total": 200,
-  "public_commits": 88,
+  "contributions_total": 203,
+  "public_commits": 91,
   "restricted_contributions": 105,
   "weekly_is_illustrative": false,
   "weekly": [
@@ -28,11 +28,11 @@
     },
     {
       "first_day": "2026-01-25",
-      "count": 12
+      "count": 13
     },
     {
       "first_day": "2026-02-01",
-      "count": 5
+      "count": 4
     },
     {
       "first_day": "2026-02-08",
@@ -52,11 +52,11 @@
     },
     {
       "first_day": "2026-03-08",
-      "count": 10
+      "count": 11
     },
     {
       "first_day": "2026-03-15",
-      "count": 14
+      "count": 13
     },
     {
       "first_day": "2026-03-22",
@@ -220,29 +220,29 @@
     },
     {
       "first_day": "2026-12-27",
-      "count": 5
+      "count": 8
     }
   ],
   "languages": [
     {
       "name": "TypeScript",
       "bytes": 1080235,
-      "pct": 57.2
+      "pct": 56.2
     },
     {
       "name": "JavaScript",
       "bytes": 395702,
-      "pct": 21.0
+      "pct": 20.6
     },
     {
       "name": "Python",
-      "bytes": 205700,
-      "pct": 10.9
+      "bytes": 238708,
+      "pct": 12.4
     },
     {
       "name": "Java",
       "bytes": 183427,
-      "pct": 9.7
+      "pct": 9.6
     },
     {
       "name": "C/C++",
